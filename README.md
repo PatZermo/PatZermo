@@ -6,7 +6,7 @@ if recruiter == True:
     print("I am Patricio Zermo Dopico")
     print("🔍 Welcome to my Github:")
     print("My skills are: ")
-    programming = ["Python", "R", "SQL", "Visual Basic"]
+    programming = ["Python", "R", "SQL", "JavaScript", "Visual Basic"]
     mlLibraries = ["SciKit Learn", "NumPy", "Pandas", "MatPlotLib"]
     dlLibraries = ["TensorFlow", "Keras", "PyTorch", "Transformers", "LangChain"]
     tools = ["Power BI", "Excel", "CSV", "JSON", "HTML", "CSS"]
