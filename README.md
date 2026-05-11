@@ -20,7 +20,8 @@ if recruiter == True:
     print(f"A while ago, I started learning and familiarizing myself with deep learning libraries {dlLibraries}")
     print("And studying neural networks, LLMs, NLP, and computer vision, aiming to develop myself in the field of AI.")
     print(f"🚀 Today, that step forward is a reality: I currently work as an LLM Evals Engineer!")
-    print(f"I specialize in stress-testing models via {evalFocus[0]}, designing rigorous {evalFocus[1]}, and curating high-quality data for {evalFocus[2]}.")
+    print(f"I specialize in stress-testing models via {evalFocus[0]}.")
+    print(f"Also designing rigorous {evalFocus[1]}, and curating high-quality data for {evalFocus[2]}.")
     print(f"Additionally, I have knowledge and very good proficiency in: {tools}")
     print("I hope you didn't mind counting the indices of the lists 😄")
 else:
